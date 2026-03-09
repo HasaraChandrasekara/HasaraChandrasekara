@@ -13,19 +13,20 @@ I also build simple web systems using modern web technologies.
 🌱 Currently improving my UI & Web Design Skills
 
 🛠 Skills
--Design
-Poster Design
-Social Media Graphics
-Flyer Design
-Digital Artwork
 
--Development
-HTML
-CSS
-PHP
-MySQL
+-Design-
+Poster Design,
+Social Media Graphics,
+Flyer Design,
+Digital Artwork,
 
--Tools
-Canva
-Adobe Photoshop
-GitHub
+-Development-
+HTML.
+CSS,
+PHP,
+MySQL,
+
+-Tools-
+Canva,
+Adobe Photoshop,
+GitHub,
