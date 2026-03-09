@@ -1,16 +1,31 @@
 ## Hi there 👋
+I'm Hasara, 🎨 Graphic Designer | 💻 Web Developer based in Sri Lanka
 
-<!--
-**HasaraChandrasekara/HasaraChandrasekara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a creative designer who loves turning ideas into visual designs.
+I create posters, social media designs, flyers, and digital artwork.
+I also build simple web systems using modern web technologies.
 
-Here are some ideas to get you started:
+👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎨 Passionate about Graphic Design
+💻 Learning Web Development
+🖌️ Creating Social Media Posters & Flyers
+🌱 Currently improving my UI & Web Design Skills
+
+🛠 Skills
+-Design
+Poster Design
+Social Media Graphics
+Flyer Design
+Digital Artwork
+
+-Development
+HTML
+CSS
+PHP
+MySQL
+
+-Tools
+Canva
+Adobe Photoshop
+GitHub
